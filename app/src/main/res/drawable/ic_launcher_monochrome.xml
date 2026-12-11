@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer vinyl disc ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,25 a29,29 0 1,0 0,58 a29,29 0 1,0 0,-58 Z"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFFFFFFF" />
+
+    <!-- Inner vinyl groove ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,32.5 a21.5,21.5 0 1,0 0,43 a21.5,21.5 0 1,0 0,-43 Z"
+        android:strokeWidth="1.4"
+        android:strokeColor="#FFFFFFFF" />
+
+    <!-- Center label outline -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,39.5 a14.5,14.5 0 1,0 0,29 a14.5,14.5 0 1,0 0,-29 Z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#FFFFFFFF" />
+
+    <!-- Centered checkmark -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M46.5,54.5 L51.8,59.6 L61.8,49.0"
+        android:strokeWidth="4.0"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

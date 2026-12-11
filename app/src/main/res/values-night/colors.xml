@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Notification dark-mode tokens -->
+    <color name="notification_title_text">#FFF8FAFC</color>
+    <color name="notification_muted_text">#FF9CA3AF</color>
+    <color name="notification_button_bg">#FF232936</color>
+    <color name="notification_button_stroke">#FF343D4F</color>
+    <color name="notification_button_text">#FFF1F5F9</color>
+    <color name="notification_primary_fg">#FF0A0D12</color>
+    <color name="notification_progress_track">#FF2A3140</color>
+
+    <color name="notification_focus_accent">#FF5EEAD4</color>
+    <color name="notification_focus_pill">#FF5EEAD4</color>
+    <color name="notification_focus_badge_bg">#2B5EEAD4</color>
+
+    <color name="notification_lag_accent">#FFFB7185</color>
+    <color name="notification_lag_pill">#FFFB7185</color>
+    <color name="notification_lag_badge_bg">#2BFB7185</color>
+
+    <color name="notification_idle_accent">#FFFBBF24</color>
+    <color name="notification_idle_pill">#FFFBBF24</color>
+    <color name="notification_idle_badge_bg">#2BFBBF24</color>
+</resources>
